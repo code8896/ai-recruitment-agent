@@ -1,0 +1,14 @@
+李明
+邮箱：bob@example.com  电话：13900002222
+
+教育背景：某学院 软件工程 本科
+
+技能：Java, Spring, MySQL, Redis, Git, Docker, Linux, Vue
+
+工作经验：2 年 Java 后端开发经验，参与过电商后台、订单系统和内部管理平台开发。
+
+项目经历：
+1. 电商订单管理系统：负责订单查询、库存扣减和后台接口开发，使用 Spring、MySQL、Redis。
+2. 内部管理平台：参与前后端联调，使用 Vue 和 Java 完成权限管理模块。
+
+说明：了解 Python 基础，但没有完整 AI Agent 或 RAG 项目经验。

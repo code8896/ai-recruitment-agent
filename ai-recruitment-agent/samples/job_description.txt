@@ -1,0 +1,9 @@
+后端开发工程师 / AI 应用方向
+岗位要求：
+- 3 年以上 Python 后端开发经验，熟悉 FastAPI、PostgreSQL、Redis。
+- 熟悉 LLM、RAG、Agent 工作流，有 OpenAI 或 LangChain 项目经验优先。
+- 能独立设计接口、数据库表结构和异步任务流程。
+- 熟悉 Docker、Linux、Git，有线上问题排查经验。
+主要职责：
+- 负责 AI 招聘产品的后端 API、简历解析流程和评分服务。
+- 与前端和算法同学协作，提升系统稳定性和响应速度。
